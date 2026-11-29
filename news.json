@@ -1,5 +1,13 @@
 [
   {
+    "headline": "Wizards relieve Brian Keefe of coaching duties",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/wizards-relieve-brian-keefe-of-coaching-duties",
+    "publishedAt": "2026-11-28",
+    "team": "WAS",
+    "postedAt": 1795958119549
+  },
+  {
     "headline": "LeBron James, Joel Embiid to sit Saturday's game against Rockets",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/lebron-james-joel-embiid-out-with-injury-management",
@@ -310,13 +318,5 @@
     "publishedAt": "2026-11-17",
     "team": "ATL",
     "postedAt": 1795007958002
-  },
-  {
-    "headline": "Pistons' Duncan Robinson sidelined with left quadriceps strain",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/detroit-pistons-duncan-robinson-injury-out",
-    "publishedAt": "2026-11-17",
-    "team": "DET",
-    "postedAt": 1795007958001
   }
 ]
