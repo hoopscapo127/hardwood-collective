@@ -1,5 +1,13 @@
 [
   {
+    "headline": "LeBron James, Joel Embiid to sit Saturday's game against Rockets",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/lebron-james-joel-embiid-out-with-injury-management",
+    "publishedAt": "2026-11-28",
+    "team": "PHI",
+    "postedAt": 1795914850000
+  },
+  {
     "headline": "Warriors seek offensive rhythm, defensive consistency as Stephen Curry mends",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/stephen-curry-out-oblique-making-progress",
@@ -310,13 +318,5 @@
     "publishedAt": "2026-11-17",
     "team": "DET",
     "postedAt": 1795007958001
-  },
-  {
-    "headline": "Cleveland's Evan Mobley out 7-10 days with toe injury",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/clevelands-evan-mobley-out-7-10-days-with-toe-injury",
-    "publishedAt": "2026-11-16",
-    "team": "CLE",
-    "postedAt": 1795007958000
   }
 ]
