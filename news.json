@@ -1,5 +1,13 @@
 [
   {
+    "headline": "Ja Morant back in Blazers' lineup vs. Pelicans",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/ja-morant-returns-to-action-on-sunday",
+    "publishedAt": "2026-11-29",
+    "team": "POR",
+    "postedAt": 1796001273000
+  },
+  {
     "headline": "Wizards relieve Brian Keefe of coaching duties",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/wizards-relieve-brian-keefe-of-coaching-duties",
@@ -310,13 +318,5 @@
     "publishedAt": "2026-11-19",
     "team": "SAS",
     "postedAt": 1795050855000
-  },
-  {
-    "headline": "Hawks' CJ McCollum to miss at least four weeks with left calf strain",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/hawks-cj-mccollum-to-miss-at-least-four-weeks-with-left-calf-strain",
-    "publishedAt": "2026-11-17",
-    "team": "ATL",
-    "postedAt": 1795007958002
   }
 ]
