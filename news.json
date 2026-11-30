@@ -1,5 +1,21 @@
 [
   {
+    "headline": "Victor Wembanyama's 40-point game vs. Celtics sets record",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/victor-wembanyama-history-40-point-game-celtics",
+    "publishedAt": "2026-11-29",
+    "team": "SAS",
+    "postedAt": 1796044755001
+  },
+  {
+    "headline": "Deni Avdija (leg) leaves game vs. Pelicans",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/deni-avdija-leg-injury-pelicans",
+    "publishedAt": "2026-11-29",
+    "team": "POR",
+    "postedAt": 1796044755000
+  },
+  {
     "headline": "Ja Morant back in Blazers' lineup vs. Pelicans",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/ja-morant-returns-to-action-on-sunday",
@@ -302,21 +318,5 @@
     "publishedAt": "2026-11-18",
     "team": "LAL",
     "postedAt": 1795050855002
-  },
-  {
-    "headline": "Raptors say Kawhi Leonard making progress, out at least another week",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/raptors-kawhi-leonard-progressing",
-    "publishedAt": "2026-11-18",
-    "team": "TOR",
-    "postedAt": 1795050855001
-  },
-  {
-    "headline": "Spurs guard Dylan Harper out for Thursday's game with hip soreness",
-    "source": "AP via NBA.com",
-    "url": "https://www.nba.com/news/spurs-dylan-harper-hip-soreness",
-    "publishedAt": "2026-11-19",
-    "team": "SAS",
-    "postedAt": 1795050855000
   }
 ]
