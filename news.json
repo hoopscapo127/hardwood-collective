@@ -1,5 +1,13 @@
 [
   {
+    "headline": "Tyrese Haliburton set to return on Tuesday against Cavaliers",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/tyrese-haliburton-set-to-return-tuesday",
+    "publishedAt": "2026-11-30",
+    "team": "IND",
+    "postedAt": 1796174063000
+  },
+  {
     "headline": "Evan Mobley cleared for full basketball activities after toe injury",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/evan-mobley-cleared-basketball-activities-toe-injury",
@@ -310,13 +318,5 @@
     "publishedAt": "2026-11-19",
     "team": null,
     "postedAt": 1795180725000
-  },
-  {
-    "headline": "Naismith Basketball Hall of Fame CEO John Doleva to retire at end of 2026",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/naismith-hall-of-fame-ceo-john-doleva-to-retire-2026",
-    "publishedAt": "2026-11-19",
-    "team": null,
-    "postedAt": 1795137243001
   }
 ]
