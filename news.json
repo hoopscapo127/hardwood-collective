@@ -1,5 +1,29 @@
 [
   {
+    "headline": "Mavs reverse course on arena plan, reach deal to stay downtown",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/mavs-reverse-course-on-arena-plan-reach-deal-to-stay-downtown",
+    "publishedAt": "2026-12-02",
+    "team": "DAL",
+    "postedAt": 1796217283002
+  },
+  {
+    "headline": "Monthly NBA Awards: Victor Wembanyama, Giannis Antetokounmpo win honors for October-November",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/players-rookies-monthly-awards-october-november-2026",
+    "publishedAt": "2026-12-01",
+    "team": null,
+    "postedAt": 1796217283001
+  },
+  {
+    "headline": "USA Basketball clinches spot in 2027 World Cup",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/usa-basketball-clinches-spot-in-2027-world-cup",
+    "publishedAt": "2026-12-01",
+    "team": null,
+    "postedAt": 1796217283000
+  },
+  {
     "headline": "Tyrese Haliburton set to return on Tuesday against Cavaliers",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/tyrese-haliburton-set-to-return-tuesday",
@@ -294,29 +318,5 @@
     "publishedAt": "2026-11-20",
     "team": "TOR",
     "postedAt": 1795223677001
-  },
-  {
-    "headline": "Dallas Mavericks name Ryan Tanke Chief Operating Officer",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/dallas-mavericks-name-ryan-tanke-chief-operating-officer",
-    "publishedAt": "2026-11-20",
-    "team": "DAL",
-    "postedAt": 1795223677000
-  },
-  {
-    "headline": "Nets relive their ABA glory, honoring Dr. J and the 1974 and 1976 title teams",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/nets-relive-their-aba-glory-honoring-dr-j-and-the-1974-and-1976-title-teams",
-    "publishedAt": "2026-11-19",
-    "team": "BKN",
-    "postedAt": 1795180725001
-  },
-  {
-    "headline": "Starting 5: Nuggets and 76ers complete 17-point comebacks, Jazz edge Lakers",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/starting-5-november-19-2026",
-    "publishedAt": "2026-11-19",
-    "team": null,
-    "postedAt": 1795180725000
   }
 ]
