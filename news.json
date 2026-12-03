@@ -1,5 +1,13 @@
 [
   {
+    "headline": "Zach LaVine out for multiple weeks (right knee)",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/zach-lavine-out-for-multiple-weeks-right-knee",
+    "publishedAt": "2026-12-02",
+    "team": "SAC",
+    "postedAt": 1796303683000
+  },
+  {
     "headline": "Pistons' Jalen Duren suffers ankle sprain during workout",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/jalen-duren-suffers-ankle-sprain",
@@ -310,13 +318,5 @@
     "publishedAt": "2026-11-21",
     "team": "CLE",
     "postedAt": 1795266852001
-  },
-  {
-    "headline": "Bulls rookie Caleb Wilson looking to make the most of his recovery from another hand injury",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/bulls-rookie-caleb-wilson-hand-recovery",
-    "publishedAt": "2026-11-21",
-    "team": "CHI",
-    "postedAt": 1795266852000
   }
 ]
