@@ -1,5 +1,21 @@
 [
   {
+    "headline": "Pistons' Jalen Duren suffers ankle sprain during workout",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/jalen-duren-suffers-ankle-sprain",
+    "publishedAt": "2026-12-02",
+    "team": "DET",
+    "postedAt": 1796260456001
+  },
+  {
+    "headline": "Grizzlies' Cam Spencer fined $25K for kicking water bottle into stands",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/grizzlies-cam-spencer-fined-25k",
+    "publishedAt": "2026-12-02",
+    "team": "MEM",
+    "postedAt": 1796260456000
+  },
+  {
     "headline": "Mavs reverse course on arena plan, reach deal to stay downtown",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/mavs-reverse-course-on-arena-plan-reach-deal-to-stay-downtown",
@@ -302,21 +318,5 @@
     "publishedAt": "2026-11-21",
     "team": "CHI",
     "postedAt": 1795266852000
-  },
-  {
-    "headline": "Anthony Edwards working through rehab, is unsure when he'll be back in lineup",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/anthony-edwards-working-through-rehab-is-unsure-when-hell-be-back-in-lineup",
-    "publishedAt": "2026-11-20",
-    "team": "MIN",
-    "postedAt": 1795223677002
-  },
-  {
-    "headline": "Raptors provide injury updates for RJ Barrett and Collin Murray-Boyles",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/raptors-updates-barrett-murray-boyles",
-    "publishedAt": "2026-11-20",
-    "team": "TOR",
-    "postedAt": 1795223677001
   }
 ]
