@@ -1,5 +1,29 @@
 [
   {
+    "headline": "Kings fire coach Doug Christie after two years leading Sacramento",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/kings-fire-coach-doug-christie-after-2-plus-years-in-sacramento",
+    "publishedAt": "2026-12-03",
+    "team": "SAC",
+    "postedAt": 1796346831002
+  },
+  {
+    "headline": "Suns trade Jalen Green to Pelicans for Dejounte Murray and draft compensation",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/suns-pelicans-jalen-green-dejounte-murray-trade",
+    "publishedAt": "2026-12-03",
+    "team": "PHX",
+    "postedAt": 1796346831001
+  },
+  {
+    "headline": "Luka Dončić makes history with 45, 12, 11 vs. Pelicans",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/luka-doncic-continues-historic-hot-start-to-2026-27-season",
+    "publishedAt": "2026-12-03",
+    "team": "LAL",
+    "postedAt": 1796346831000
+  },
+  {
     "headline": "Zach LaVine out for multiple weeks (right knee)",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/zach-lavine-out-for-multiple-weeks-right-knee",
@@ -294,29 +318,5 @@
     "publishedAt": "2026-11-22",
     "team": "NYK",
     "postedAt": 1795353266000
-  },
-  {
-    "headline": "Innovation by injury: Finger blister forces Victor Wembanyama into debuting the 'shunk'",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/innovation-by-injury-finger-blister-forces-victor-wembanyama-into-debuting-the-shunk",
-    "publishedAt": "2026-11-20",
-    "team": "SAS",
-    "postedAt": 1795310057001
-  },
-  {
-    "headline": "Rockets' Alperen Sengun is answering all the questions with his hot start",
-    "source": "The Athletic",
-    "url": "https://www.nba.com/news/alperen-sengun-is-leveling-up-houston-rockets",
-    "publishedAt": "2026-11-20",
-    "team": "HOU",
-    "postedAt": 1795310057000
-  },
-  {
-    "headline": "James Harden's new role, same old burst: A 51-point night that moved him past Kobe Bryant",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/james-hardens-51-points-passes-kobe-bryant",
-    "publishedAt": "2026-11-21",
-    "team": "CLE",
-    "postedAt": 1795266852001
   }
 ]
