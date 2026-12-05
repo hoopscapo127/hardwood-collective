@@ -1,5 +1,21 @@
 [
   {
+    "headline": "Curry returns to practice with Warriors, scrimmages to test torn abdominal",
+    "source": "AP",
+    "url": "https://www.nba.com/news/curry-returns-to-practice-with-warriors-scrimmages-to-test-torn-abdominal",
+    "publishedAt": "2026-12-04",
+    "team": "GSW",
+    "postedAt": 1796476427000
+  },
+  {
+    "headline": "Hawks' Dort leaves NBA Cup quarterfinal victory with shoulder injury",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/hawks-lu-dort-leaves-nba-cup-quarterfinal-shoulder-injury",
+    "publishedAt": "2026-12-04",
+    "team": "ATL",
+    "postedAt": 1796476426999
+  },
+  {
     "headline": "James Harden becomes 11th player in NBA history to record 9,000 assists",
     "source": "NBA on X",
     "url": "https://x.com/NBA/status/2128679255701594321",
@@ -302,21 +318,5 @@
     "publishedAt": "2026-11-23",
     "team": "DEN",
     "postedAt": 1795440067000
-  },
-  {
-    "headline": "OKC's Shai Gilgeous-Alexander, Miami's Giannis Antetokounmpo both out of Thunder-Heat matchup",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/okcs-shai-gilgeous-alexander-miamis-giannis-antetokounmpo-both-out-of-thunder-heat-matchup",
-    "publishedAt": "2026-11-22",
-    "team": null,
-    "postedAt": 1795396431001
-  },
-  {
-    "headline": "Norman Powell sidelined with hamstring strain",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/norman-powell-sidelined-with-hamstring-strain",
-    "publishedAt": "2026-11-22",
-    "team": "CHI",
-    "postedAt": 1795396431000
   }
 ]
