@@ -1,5 +1,13 @@
 [
   {
+    "headline": "James Harden becomes 11th player in NBA history to record 9,000 assists",
+    "source": "NBA on X",
+    "url": "https://x.com/NBA/status/2128679255701594321",
+    "publishedAt": "2026-12-03",
+    "team": "CLE",
+    "postedAt": 1796433228000
+  },
+  {
     "headline": "Klay Thompson passes Ray Allen for No. 3 on all-time 3-pointers made list",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/klay-thompson-passes-ray-allen-3-pointers-made",
@@ -310,13 +318,5 @@
     "publishedAt": "2026-11-22",
     "team": "CHI",
     "postedAt": 1795396431000
-  },
-  {
-    "headline": "Victor Wembanyama finds another 'first' with a 2nd 50-15-5 stat line",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/victor-wembanyama-finds-another-first-with-a-2nd-50-15-5-stat-line",
-    "publishedAt": "2026-11-22",
-    "team": "SAS",
-    "postedAt": 1795353266001
   }
 ]
