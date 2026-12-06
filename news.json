@@ -1,5 +1,21 @@
 [
   {
+    "headline": "Emirates NBA Cup 2026: Spurs, Hawks advance to Semifinals",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4",
+    "publishedAt": "2026-12-05",
+    "team": null,
+    "postedAt": 1796519627000
+  },
+  {
+    "headline": "Trail Blazers' President of Business Operations Dewayne Hankins steps down",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/portland-trail-blazers-dewayne-hankins-steps-down",
+    "publishedAt": "2026-12-04",
+    "team": "POR",
+    "postedAt": 1796519626999
+  },
+  {
     "headline": "Curry returns to practice with Warriors, scrimmages to test torn abdominal",
     "source": "AP",
     "url": "https://www.nba.com/news/curry-returns-to-practice-with-warriors-scrimmages-to-test-torn-abdominal",
@@ -302,21 +318,5 @@
     "publishedAt": "2026-11-23",
     "team": null,
     "postedAt": 1795482867001
-  },
-  {
-    "headline": "Grizzlies' GG Jackson II named NBA Cares Bob Lanier Community Assist Award October winner",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/grizzlies-gg-jackson-bob-lanier-award-october",
-    "publishedAt": "2026-11-23",
-    "team": "MEM",
-    "postedAt": 1795482867000
-  },
-  {
-    "headline": "Nuggets' Murray, Jokić make history in wild overtime win over Bulls",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/nuggets-murray-jokic-make-history-in-win-over-bulls",
-    "publishedAt": "2026-11-23",
-    "team": "DEN",
-    "postedAt": 1795440067000
   }
 ]
