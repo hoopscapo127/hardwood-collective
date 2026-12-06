@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "source": "Basketball-Reference.com",
   "players": {
     "jamesle01": {
@@ -33,7 +33,7 @@
     },
     "hardeja01": {
       "g": 20,
-      "ws": 1.4
+      "ws": 1.5
     },
     "doncilu01": {
       "g": 20,
@@ -48,8 +48,8 @@
       "ws": 1.1
     },
     "tatumja01": {
-      "g": 20,
-      "ws": 2.7
+      "g": 21,
+      "ws": 2.8
     },
     "lillada01": {
       "g": 18,
@@ -60,7 +60,7 @@
       "ws": 1.5
     },
     "georgpa01": {
-      "g": 18,
+      "g": 19,
       "ws": 1.7
     },
     "greendr01": {
@@ -152,8 +152,8 @@
       "ws": 0.3
     },
     "moranja01": {
-      "g": 7,
-      "ws": 0.4
+      "g": 8,
+      "ws": 0.5
     },
     "banchpa01": {
       "g": 2,

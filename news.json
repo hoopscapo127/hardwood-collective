@@ -1,5 +1,21 @@
 [
   {
+    "headline": "Grizzlies move past Blazers, to face Spurs in NBA Cup semifinals",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/story/_/id/50700189/grizzlies-beat-blazers-face-spurs-nba-cup-semifinals",
+    "publishedAt": "2026-12-06",
+    "team": "MEM",
+    "postedAt": 1796562824000
+  },
+  {
+    "headline": "Jayson Tatum takes 'big step' with efficient night in Celtics' NBA Cup win",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/story/_/id/50699248/tatum-pritchard-combine-50-nba-cup-win-pistons",
+    "publishedAt": "2026-12-05",
+    "team": "BOS",
+    "postedAt": 1796562823999
+  },
+  {
     "headline": "Emirates NBA Cup 2026: Spurs, Hawks advance to Semifinals",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4",
@@ -302,21 +318,5 @@
     "publishedAt": "2026-11-23",
     "team": "BKN",
     "postedAt": 1795526379000
-  },
-  {
-    "headline": "Kings sign Gabe Vincent",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/kings-sign-gabe-vincent",
-    "publishedAt": "2026-11-23",
-    "team": "SAC",
-    "postedAt": 1795482867002
-  },
-  {
-    "headline": "Nikola Jokić, Anthony Davis named NBA Players of the Week",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/nba-players-week-jokic-davis-week-5",
-    "publishedAt": "2026-11-23",
-    "team": null,
-    "postedAt": 1795482867001
   }
 ]
