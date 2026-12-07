@@ -1,5 +1,13 @@
 [
   {
+    "headline": "Karl-Anthony Towns makes some double-double history vs. Wizards",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/karl-anthony-towns-21-straight-double-doubles",
+    "publishedAt": "2026-12-07",
+    "team": "NYK",
+    "postedAt": 1796649229000
+  },
+  {
     "headline": "Grizzlies move past Blazers, to face Spurs in NBA Cup semifinals",
     "source": "ESPN",
     "url": "https://www.espn.com/nba/story/_/id/50700189/grizzlies-beat-blazers-face-spurs-nba-cup-semifinals",
@@ -310,13 +318,5 @@
     "publishedAt": "2026-11-24",
     "team": "LAC",
     "postedAt": 1795569254000
-  },
-  {
-    "headline": "Nets guard Nolan Traore (hamstring) sidelined 8 to 10 weeks",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/nets-guard-nolan-traore-hamstring-sidelined-8-to-10-weeks",
-    "publishedAt": "2026-11-23",
-    "team": "BKN",
-    "postedAt": 1795526379000
   }
 ]
