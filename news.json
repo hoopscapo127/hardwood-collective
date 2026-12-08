@@ -1,5 +1,13 @@
 [
   {
+    "headline": "Voting for 2027 NBA All-Star Game set to tip off on December 15",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/voting-for-2027-nba-all-star-game-set-to-tip-off-on-dec-15",
+    "publishedAt": "2026-12-08",
+    "team": null,
+    "postedAt": 1796735635000
+  },
+  {
     "headline": "Michael Jordan contributes $20M to NBA Players Legacy Fund to launch new initiative, 'The Jordan Assist'",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/michael-jordan-contributes-20m-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist",
@@ -310,13 +318,5 @@
     "publishedAt": "2026-11-25",
     "team": null,
     "postedAt": 1795655674000
-  },
-  {
-    "headline": "Wolves clear Donte DiVincenzo for full-team drills, 7 months after Achilles tendon tear",
-    "source": "AP",
-    "url": "https://www.nba.com/news/wolves-donte-divincenzo-full-team-drills",
-    "publishedAt": "2026-11-25",
-    "team": "MIN",
-    "postedAt": 1795612679001
   }
 ]
