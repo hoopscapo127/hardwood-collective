@@ -1,5 +1,29 @@
 [
   {
+    "headline": "Michael Jordan contributes $20M to NBA Players Legacy Fund to launch new initiative, 'The Jordan Assist'",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/michael-jordan-contributes-20m-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist",
+    "publishedAt": "2026-12-07",
+    "team": null,
+    "postedAt": 1796692459487
+  },
+  {
+    "headline": "Stephen Curry returns to play for Warriors after 9-game absence",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/stephen-curry-available-to-play-for-warriors-after-9-game-absence",
+    "publishedAt": "2026-12-07",
+    "team": "GSW",
+    "postedAt": 1796692459486
+  },
+  {
+    "headline": "Hawks' Lu Dort (shoulder) ruled out for at least a week",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/hawks-lu-dort-shoulder-injury-out-7-to-10-days",
+    "publishedAt": "2026-12-07",
+    "team": "ATL",
+    "postedAt": 1796692459485
+  },
+  {
     "headline": "Karl-Anthony Towns makes some double-double history vs. Wizards",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/karl-anthony-towns-21-straight-double-doubles",
@@ -294,29 +318,5 @@
     "publishedAt": "2026-11-25",
     "team": "MIN",
     "postedAt": 1795612679001
-  },
-  {
-    "headline": "Kawhi Leonard begins on-court workouts, out at least another week",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/kawhi-leonard-begins-on-court-workouts-out-at-least-another-week",
-    "publishedAt": "2026-11-25",
-    "team": "TOR",
-    "postedAt": 1795612679000
-  },
-  {
-    "headline": "Grizzlies rookie forward Cameron Boozer to miss at least a month with sprained right ankle",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/memphis-cameron-boozer-to-miss-at-least-a-month-with-sprained-right-ankle",
-    "publishedAt": "2026-11-23",
-    "team": "MEM",
-    "postedAt": 1795569254001
-  },
-  {
-    "headline": "Brandon Ingram starts while making Clippers debut Monday in Houston",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/brandon-ingram-expected-to-make-clippers-debut-monday-in-houston",
-    "publishedAt": "2026-11-24",
-    "team": "LAC",
-    "postedAt": 1795569254000
   }
 ]
