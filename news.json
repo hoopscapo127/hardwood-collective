@@ -1,5 +1,29 @@
 [
   {
+    "headline": "Scottie Barnes ties Raptors record with career-high 54 points in win",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/scottie-barnes-ties-raptors-record-with-career-high-54-points",
+    "publishedAt": "2026-12-07",
+    "team": "TOR",
+    "postedAt": 1796822052117
+  },
+  {
+    "headline": "4 takeaways: Wembanyama dazzles as Spurs punch ticket to NBA Cup title game",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/4-takeaways-spurs-grizzlies-emirates-nba-cup-semifinals",
+    "publishedAt": "2026-12-08",
+    "team": "SAS",
+    "postedAt": 1796822052116
+  },
+  {
+    "headline": "4 takeaways: Tatum-led Celtics drop Hawks to advance to NBA Cup Championship",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/4-takeaways-celtics-hawks-emirates-nba-cup-semifinals",
+    "publishedAt": "2026-12-08",
+    "team": "BOS",
+    "postedAt": 1796822052115
+  },
+  {
     "headline": "Voting for 2027 NBA All-Star Game set to tip off on December 15",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/voting-for-2027-nba-all-star-game-set-to-tip-off-on-dec-15",
@@ -294,29 +318,5 @@
     "publishedAt": "2026-11-26",
     "team": "ORL",
     "postedAt": 1795698952002
-  },
-  {
-    "headline": "LeBron James nets first triple-double with 76ers in win over Heat",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/lebron-james-nets-first-triple-double-with-76ers-in-win-over-heat",
-    "publishedAt": "2026-11-25",
-    "team": "PHI",
-    "postedAt": 1795698952001
-  },
-  {
-    "headline": "Kevin Durant becomes just the 5th NBA player with 33,000 career points",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/kevin-durant-33000-points",
-    "publishedAt": "2026-11-25",
-    "team": "HOU",
-    "postedAt": 1795698952000
-  },
-  {
-    "headline": "Starting 5: Emirates NBA Cup Group Play heats up on Thanksgiving Eve",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/starting-5-november-25-2026",
-    "publishedAt": "2026-11-25",
-    "team": null,
-    "postedAt": 1795655674000
   }
 ]
