@@ -1,5 +1,21 @@
 [
   {
+    "headline": "Jalen Brunson named TIME's 2026 Athlete of the Year",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/jalen-brunson-named-time-2026-athlete-of-the-year",
+    "publishedAt": "2026-12-09",
+    "team": "NYK",
+    "postedAt": 1796908427001
+  },
+  {
+    "headline": "Leonard says not playing is 'frustrating' in first comments since injury",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/leonard-says-not-playing-is-frustrating-in-first-comments-since-injury",
+    "publishedAt": "2026-12-09",
+    "team": "TOR",
+    "postedAt": 1796908427000
+  },
+  {
     "headline": "Spurs guard Dylan Harper exits NBA Cup Semifinals with ankle injury",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/spurs-dylan-harper-exits-nba-cup-ankle-injury",
@@ -302,21 +318,5 @@
     "publishedAt": "2026-11-25",
     "team": "PHI",
     "postedAt": 1795742061002
-  },
-  {
-    "headline": "NBA announces plans for €10 billion initiative supported by leading global investors to develop arenas and entertainment districts across Europe",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/nba-announces-plans-for-e10-billion-initiative-supported-by-leading-global-investors-to-develop-arenas-and-entertainment-districts-across-europe",
-    "publishedAt": "2026-11-25",
-    "team": null,
-    "postedAt": 1795742061001
-  },
-  {
-    "headline": "Damian Lillard and Portland thankful to be reunited",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/trail-blazers-damian-lillard-perfect-pairing",
-    "publishedAt": "2026-11-25",
-    "team": "POR",
-    "postedAt": 1795742061000
   }
 ]
