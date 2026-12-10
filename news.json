@@ -1,5 +1,13 @@
 [
   {
+    "headline": "Spurs guard Dylan Harper exits NBA Cup Semifinals with ankle injury",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/spurs-dylan-harper-exits-nba-cup-ankle-injury",
+    "publishedAt": "2026-12-08",
+    "team": "SAS",
+    "postedAt": 1796865223000
+  },
+  {
     "headline": "Scottie Barnes ties Raptors record with career-high 54 points in win",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/scottie-barnes-ties-raptors-record-with-career-high-54-points",
@@ -310,13 +318,5 @@
     "publishedAt": "2026-11-25",
     "team": "POR",
     "postedAt": 1795742061000
-  },
-  {
-    "headline": "Magic sign free-agent guard/forward Kevin Porter Jr.",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/magic-sign-kevin-porter-jr",
-    "publishedAt": "2026-11-26",
-    "team": "ORL",
-    "postedAt": 1795698952002
   }
 ]
