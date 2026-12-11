@@ -1,5 +1,21 @@
 [
   {
+    "headline": "Walmart heiress' $13 billion bid for Las Vegas NBA expansion team recommended for approval, per report",
+    "source": "CBS Sports",
+    "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-recommendation/",
+    "publishedAt": "2026-12-10",
+    "team": null,
+    "postedAt": 1796951626001
+  },
+  {
+    "headline": "Malik Beasley pleads guilty on federal gambling charge for rigging games to win prop bets",
+    "source": "CBS Sports",
+    "url": "https://www.cbssports.com/nba/news/malik-beasley-pleads-guilty-federal-gambling-charges/",
+    "publishedAt": "2026-12-09",
+    "team": null,
+    "postedAt": 1796951626000
+  },
+  {
     "headline": "Jalen Brunson named TIME's 2026 Athlete of the Year",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/jalen-brunson-named-time-2026-athlete-of-the-year",
@@ -302,21 +318,5 @@
     "publishedAt": "2026-11-28",
     "team": "GSW",
     "postedAt": 1795871696000
-  },
-  {
-    "headline": "LaMelo Ball helped off court after late ankle twist in Timberwolves win",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/lamelo-ball-leaves-game-with-ankle-injury",
-    "publishedAt": "2026-11-26",
-    "team": "MIN",
-    "postedAt": 1795785397000
-  },
-  {
-    "headline": "Jaylen Brown misses second half vs. Miami with hamstring tightness",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/jaylen-brown-ruled-out-hamstring-tightness",
-    "publishedAt": "2026-11-25",
-    "team": "PHI",
-    "postedAt": 1795742061002
   }
 ]
