@@ -1,5 +1,21 @@
 [
   {
+    "headline": "Reports: Nets deal Michael Porter Jr. to Pelicans in 4-player swap",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/nets-pelicans-michael-porter-jr-trey-murphy-trade",
+    "publishedAt": "2026-12-11",
+    "team": "BKN",
+    "postedAt": 1796994831000
+  },
+  {
+    "headline": "Spurs' Keldon Johnson out several weeks with hamstring injury",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/spurs-keldon-johnson-hamstring-strain-out-several-weeks",
+    "publishedAt": "2026-12-10",
+    "team": "SAS",
+    "postedAt": 1796994830999
+  },
+  {
     "headline": "Walmart heiress' $13 billion bid for Las Vegas NBA expansion team recommended for approval, per report",
     "source": "CBS Sports",
     "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-recommendation/",
@@ -302,21 +318,5 @@
     "publishedAt": "2026-11-28",
     "team": "WAS",
     "postedAt": 1795958119549
-  },
-  {
-    "headline": "LeBron James, Joel Embiid to sit Saturday's game against Rockets",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/lebron-james-joel-embiid-out-with-injury-management",
-    "publishedAt": "2026-11-28",
-    "team": "PHI",
-    "postedAt": 1795914850000
-  },
-  {
-    "headline": "Warriors seek offensive rhythm, defensive consistency as Stephen Curry mends",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/stephen-curry-out-oblique-making-progress",
-    "publishedAt": "2026-11-28",
-    "team": "GSW",
-    "postedAt": 1795871696000
   }
 ]
