@@ -1,5 +1,13 @@
 [
   {
+    "headline": "Warriors' Jimmy Butler, Moses Moody progressing in recoveries from knee surgeries",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/warriors-jimmy-butler-moses-moody-progressing-surgeries",
+    "publishedAt": "2026-12-11",
+    "team": "GSW",
+    "postedAt": 1797038024000
+  },
+  {
     "headline": "Reports: Nets deal Michael Porter Jr. to Pelicans in 4-player swap",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/nets-pelicans-michael-porter-jr-trey-murphy-trade",
@@ -310,13 +318,5 @@
     "publishedAt": "2026-11-29",
     "team": "POR",
     "postedAt": 1796001273000
-  },
-  {
-    "headline": "Wizards relieve Brian Keefe of coaching duties",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/wizards-relieve-brian-keefe-of-coaching-duties",
-    "publishedAt": "2026-11-28",
-    "team": "WAS",
-    "postedAt": 1795958119549
   }
 ]
