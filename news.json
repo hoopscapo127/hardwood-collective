@@ -1,5 +1,21 @@
 [
   {
+    "headline": "Hawks guard Jalen Johnson exits early vs. Trail Blazers after ankle injury",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/hawks-jalen-johnson-exits-injury",
+    "publishedAt": "2026-12-13",
+    "team": "ATL",
+    "postedAt": 1797167630001
+  },
+  {
+    "headline": "Magic's Franz Wagner leaves game vs. 76ers with sprained left ankle",
+    "source": "AP",
+    "url": "https://www.nba.com/news/magic-franz-wagner-sprained-left-ankle",
+    "publishedAt": "2026-12-13",
+    "team": "ORL",
+    "postedAt": 1797167630000
+  },
+  {
     "headline": "Kyrie Irving to play through thumb fracture with splint",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/kyrie-irving-thumb-injury-dec-2026",
@@ -302,21 +318,5 @@
     "publishedAt": "2026-12-01",
     "team": null,
     "postedAt": 1796217283001
-  },
-  {
-    "headline": "USA Basketball clinches spot in 2027 World Cup",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/usa-basketball-clinches-spot-in-2027-world-cup",
-    "publishedAt": "2026-12-01",
-    "team": null,
-    "postedAt": 1796217283000
-  },
-  {
-    "headline": "Tyrese Haliburton set to return on Tuesday against Cavaliers",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/tyrese-haliburton-set-to-return-tuesday",
-    "publishedAt": "2026-11-30",
-    "team": "IND",
-    "postedAt": 1796174063000
   }
 ]
