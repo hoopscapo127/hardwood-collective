@@ -1,5 +1,29 @@
 [
   {
+    "headline": "Kyrie Irving to play through thumb fracture with splint",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/kyrie-irving-thumb-injury-dec-2026",
+    "publishedAt": "2026-12-12",
+    "team": "DAL",
+    "postedAt": 1797124426002
+  },
+  {
+    "headline": "Celtics' Jayson Tatum named Emirates NBA Cup MVP",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/jayson-tatum-2026-emirates-nba-cup-mvp",
+    "publishedAt": "2026-12-12",
+    "team": "BOS",
+    "postedAt": 1797124426001
+  },
+  {
+    "headline": "Commissioner Silver touches on expansion, NBA Europe, future of NBA Cup",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/commissioner-silver-expansion-cup-nba-europe",
+    "publishedAt": "2026-12-12",
+    "team": null,
+    "postedAt": 1797124426000
+  },
+  {
     "headline": "Emirates NBA Cup Championship recap: Celtics top Spurs to take title",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/emirates-nba-cup-championship-spurs-celtics-live-updates",
@@ -294,29 +318,5 @@
     "publishedAt": "2026-11-30",
     "team": "IND",
     "postedAt": 1796174063000
-  },
-  {
-    "headline": "Evan Mobley cleared for full basketball activities after toe injury",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/evan-mobley-cleared-basketball-activities-toe-injury",
-    "publishedAt": "2026-11-30",
-    "team": "CLE",
-    "postedAt": 1796131054000
-  },
-  {
-    "headline": "Bucks center Myles Turner sidelined with sprained MCL",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/bucks-center-myles-turner-sidelined-with-sprained-mcl",
-    "publishedAt": "2026-11-30",
-    "team": "MIL",
-    "postedAt": 1796087667001
-  },
-  {
-    "headline": "Miami to host NBA All-Star 2028",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/nba-all-star-2028-miami-heat-announcement",
-    "publishedAt": "2026-11-30",
-    "team": "MIA",
-    "postedAt": 1796087667000
   }
 ]
