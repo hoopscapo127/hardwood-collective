@@ -1,5 +1,21 @@
 [
   {
+    "headline": "Emirates NBA Cup: Jayson Tatum, Victor Wembanyama headline All-Tournament Team",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/all-tournament-team-emirates-nba-cup-2026",
+    "publishedAt": "2026-12-12",
+    "team": null,
+    "postedAt": 1797297230001
+  },
+  {
+    "headline": "LeBron James makes 1st hole-in-one at Isleworth Golf and Country Club",
+    "source": "AP",
+    "url": "https://www.nba.com/news/lebron-james-makes-1st-hole-in-one-at-isleworth-golf-and-country-club",
+    "publishedAt": "2026-12-13",
+    "team": "LAL",
+    "postedAt": 1797297230000
+  },
+  {
     "headline": "Hawks guard Jalen Johnson exits early vs. Trail Blazers after ankle injury",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/hawks-jalen-johnson-exits-injury",
@@ -302,21 +318,5 @@
     "publishedAt": "2026-12-02",
     "team": "MEM",
     "postedAt": 1796260456000
-  },
-  {
-    "headline": "Mavs reverse course on arena plan, reach deal to stay downtown",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/mavs-reverse-course-on-arena-plan-reach-deal-to-stay-downtown",
-    "publishedAt": "2026-12-02",
-    "team": "DAL",
-    "postedAt": 1796217283002
-  },
-  {
-    "headline": "Monthly NBA Awards: Victor Wembanyama, Giannis Antetokounmpo win honors for October-November",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/players-rookies-monthly-awards-october-november-2026",
-    "publishedAt": "2026-12-01",
-    "team": null,
-    "postedAt": 1796217283001
   }
 ]
