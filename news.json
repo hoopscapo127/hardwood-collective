@@ -1,5 +1,13 @@
 [
   {
+    "headline": "Starting 5: Wemby drops 46 in epic rally, Celtics extend streak & what's trending",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/starting-5-december-14-2026",
+    "publishedAt": "2026-12-14",
+    "team": null,
+    "postedAt": 1797340428000
+  },
+  {
     "headline": "Emirates NBA Cup: Jayson Tatum, Victor Wembanyama headline All-Tournament Team",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/all-tournament-team-emirates-nba-cup-2026",
@@ -310,13 +318,5 @@
     "publishedAt": "2026-12-02",
     "team": "DET",
     "postedAt": 1796260456001
-  },
-  {
-    "headline": "Grizzlies' Cam Spencer fined $25K for kicking water bottle into stands",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/grizzlies-cam-spencer-fined-25k",
-    "publishedAt": "2026-12-02",
-    "team": "MEM",
-    "postedAt": 1796260456000
   }
 ]
