@@ -1,5 +1,29 @@
 [
   {
+    "headline": "Blazers star Damian Lillard under NBA medical review for possibility of new blood clot in calf, per report",
+    "source": "CBS Sports",
+    "url": "https://www.cbssports.com/nba/news/damian-lillard-injury-update-blood-clot-portland-trail-blazers/",
+    "publishedAt": "2026-12-15",
+    "team": "POR",
+    "postedAt": 1797426530002
+  },
+  {
+    "headline": "Knicks' Jalen Brunson named AP Male Athlete of the Year",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/jalen-brunson-named-ap-male-athlete-of-the-year",
+    "publishedAt": "2026-12-15",
+    "team": "NYK",
+    "postedAt": 1797426530001
+  },
+  {
+    "headline": "Hawks' CJ McCollum (calf strain) to resume basketball activities",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/cj-mccollum-to-resume-basketball-activities",
+    "publishedAt": "2026-12-15",
+    "team": "ATL",
+    "postedAt": 1797426530000
+  },
+  {
     "headline": "Wizards to honor Alex Ovechkin with Wizard of Gr8ness Night",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/washington-wizards-to-honor-alex-ovechkin",
@@ -294,29 +318,5 @@
     "publishedAt": "2026-12-04",
     "team": "MIA",
     "postedAt": 1796390027001
-  },
-  {
-    "headline": "Kings fire coach Doug Christie after two years leading Sacramento",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/kings-fire-coach-doug-christie-after-2-plus-years-in-sacramento",
-    "publishedAt": "2026-12-03",
-    "team": "SAC",
-    "postedAt": 1796346831002
-  },
-  {
-    "headline": "Suns trade Jalen Green to Pelicans for Dejounte Murray and draft compensation",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/suns-pelicans-jalen-green-dejounte-murray-trade",
-    "publishedAt": "2026-12-03",
-    "team": "PHX",
-    "postedAt": 1796346831001
-  },
-  {
-    "headline": "Luka Dončić makes history with 45, 12, 11 vs. Pelicans",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/luka-doncic-continues-historic-hot-start-to-2026-27-season",
-    "publishedAt": "2026-12-03",
-    "team": "LAL",
-    "postedAt": 1796346831000
   }
 ]
