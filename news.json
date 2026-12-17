@@ -1,5 +1,29 @@
 [
   {
+    "headline": "Nuggets trade Aaron Gordon and picks to Clippers for three players",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/nuggets-clippers-aaron-gordon-trade",
+    "publishedAt": "2026-12-17",
+    "team": "DEN",
+    "postedAt": 1797512935002
+  },
+  {
+    "headline": "Luka Dončić explodes for team-record 31 points in 1st quarter vs. Wolves",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/luka-doncic-lakers-record-1st-quarter",
+    "publishedAt": "2026-12-17",
+    "team": "LAL",
+    "postedAt": 1797512935001
+  },
+  {
+    "headline": "Rockets' Ime Udoka fined $50,000 for inappropriate language towards official",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/rockets-ime-udoka-fined-inappropriate-language-official",
+    "publishedAt": "2026-12-16",
+    "team": "HOU",
+    "postedAt": 1797512935000
+  },
+  {
     "headline": "Stephen Curry out vs. Pacers with right elbow soreness",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/stephen-curry-out-vs-pacers-with-right-elbow-soreness",
@@ -294,29 +318,5 @@
     "publishedAt": "2026-12-05",
     "team": null,
     "postedAt": 1796519627000
-  },
-  {
-    "headline": "Trail Blazers' President of Business Operations Dewayne Hankins steps down",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/portland-trail-blazers-dewayne-hankins-steps-down",
-    "publishedAt": "2026-12-04",
-    "team": "POR",
-    "postedAt": 1796519626999
-  },
-  {
-    "headline": "Curry returns to practice with Warriors, scrimmages to test torn abdominal",
-    "source": "AP",
-    "url": "https://www.nba.com/news/curry-returns-to-practice-with-warriors-scrimmages-to-test-torn-abdominal",
-    "publishedAt": "2026-12-04",
-    "team": "GSW",
-    "postedAt": 1796476427000
-  },
-  {
-    "headline": "Hawks' Dort leaves NBA Cup quarterfinal victory with shoulder injury",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/hawks-lu-dort-leaves-nba-cup-quarterfinal-shoulder-injury",
-    "publishedAt": "2026-12-04",
-    "team": "ATL",
-    "postedAt": 1796476426999
   }
 ]
