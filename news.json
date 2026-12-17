@@ -1,5 +1,21 @@
 [
   {
+    "headline": "Stephen Curry out vs. Pacers with right elbow soreness",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/stephen-curry-out-vs-pacers-with-right-elbow-soreness",
+    "publishedAt": "2026-12-16",
+    "team": "GSW",
+    "postedAt": 1797469730001
+  },
+  {
+    "headline": "Bucks' Ryan Rollins and Mavericks' P.J. Washington fined $25,000 for altercation",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/ryan-rollins-pj-washington-fined-altercation",
+    "publishedAt": "2026-12-16",
+    "team": null,
+    "postedAt": 1797469730000
+  },
+  {
     "headline": "Blazers star Damian Lillard under NBA medical review for possibility of new blood clot in calf, per report",
     "source": "CBS Sports",
     "url": "https://www.cbssports.com/nba/news/damian-lillard-injury-update-blood-clot-portland-trail-blazers/",
@@ -302,21 +318,5 @@
     "publishedAt": "2026-12-04",
     "team": "ATL",
     "postedAt": 1796476426999
-  },
-  {
-    "headline": "James Harden becomes 11th player in NBA history to record 9,000 assists",
-    "source": "NBA on X",
-    "url": "https://x.com/NBA/status/2128679255701594321",
-    "publishedAt": "2026-12-03",
-    "team": "CLE",
-    "postedAt": 1796433228000
-  },
-  {
-    "headline": "Klay Thompson passes Ray Allen for No. 3 on all-time 3-pointers made list",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/klay-thompson-passes-ray-allen-3-pointers-made",
-    "publishedAt": "2026-12-04",
-    "team": "MIA",
-    "postedAt": 1796390027001
   }
 ]
