@@ -1,5 +1,13 @@
 [
   {
+    "headline": "Starting 5: Luka Dončić and Austin Reaves headline Wednesday's action",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/starting-5-december-17-2026",
+    "publishedAt": "2026-12-17",
+    "team": null,
+    "postedAt": 1797599332000
+  },
+  {
     "headline": "Celtics sign Brad Stevens to contract extension",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/celtics-sign-brad-stevens-to-contract-extension",
@@ -310,13 +318,5 @@
     "publishedAt": "2026-12-07",
     "team": "ATL",
     "postedAt": 1796692459485
-  },
-  {
-    "headline": "Karl-Anthony Towns makes some double-double history vs. Wizards",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/karl-anthony-towns-21-straight-double-doubles",
-    "publishedAt": "2026-12-07",
-    "team": "NYK",
-    "postedAt": 1796649229000
   }
 ]
