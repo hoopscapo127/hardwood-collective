@@ -1,5 +1,29 @@
 [
   {
+    "headline": "Celtics sign Brad Stevens to contract extension",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/celtics-sign-brad-stevens-to-contract-extension",
+    "publishedAt": "2026-12-17",
+    "team": "BOS",
+    "postedAt": 1797556135002
+  },
+  {
+    "headline": "Raptors star Kawhi Leonard out 2 more months after arthroscopic surgery on knee",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/raptors-star-kawhi-leonard-out-2-more-months-after-arthroscopic-surgery-on-knee",
+    "publishedAt": "2026-12-17",
+    "team": "TOR",
+    "postedAt": 1797556135001
+  },
+  {
+    "headline": "Nuggets center Nikola Jokić and Trail Blazers guard Ja Morant fined",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/nuggets-center-nikola-jokic-and-trail-blazers-guard-ja-morant-fined",
+    "publishedAt": "2026-12-17",
+    "team": null,
+    "postedAt": 1797556135000
+  },
+  {
     "headline": "Nuggets trade Aaron Gordon and picks to Clippers for three players",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/nuggets-clippers-aaron-gordon-trade",
@@ -294,29 +318,5 @@
     "publishedAt": "2026-12-07",
     "team": "NYK",
     "postedAt": 1796649229000
-  },
-  {
-    "headline": "Grizzlies move past Blazers, to face Spurs in NBA Cup semifinals",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/story/_/id/50700189/grizzlies-beat-blazers-face-spurs-nba-cup-semifinals",
-    "publishedAt": "2026-12-06",
-    "team": "MEM",
-    "postedAt": 1796562824000
-  },
-  {
-    "headline": "Jayson Tatum takes 'big step' with efficient night in Celtics' NBA Cup win",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/story/_/id/50699248/tatum-pritchard-combine-50-nba-cup-win-pistons",
-    "publishedAt": "2026-12-05",
-    "team": "BOS",
-    "postedAt": 1796562823999
-  },
-  {
-    "headline": "Emirates NBA Cup 2026: Spurs, Hawks advance to Semifinals",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4",
-    "publishedAt": "2026-12-05",
-    "team": null,
-    "postedAt": 1796519627000
   }
 ]
