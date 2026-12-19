@@ -1,5 +1,29 @@
 [
   {
+    "headline": "DeMar DeRozan moves to No. 15 on all-time scoring list",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/demar-derozan-no-15-all-time-scoring-list",
+    "publishedAt": "2026-12-18",
+    "team": "DEN",
+    "postedAt": 1797642539002
+  },
+  {
+    "headline": "Luka Dončić explodes for team-record 31 points in 1st quarter vs. Wolves",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/luka-doncic-lakers-record-1st-quarter",
+    "publishedAt": "2026-12-17",
+    "team": "LAL",
+    "postedAt": 1797642539001
+  },
+  {
+    "headline": "Pacers, Blazers to play two preseason games in Macao in October",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/pacers-blazers-to-play-two-preseason-games-in-macao-in-october",
+    "publishedAt": "2026-12-18",
+    "team": null,
+    "postedAt": 1797642539000
+  },
+  {
     "headline": "Starting 5: Luka Dončić and Austin Reaves headline Wednesday's action",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/starting-5-december-17-2026",
@@ -294,29 +318,5 @@
     "publishedAt": "2026-12-08",
     "team": null,
     "postedAt": 1796735635000
-  },
-  {
-    "headline": "Michael Jordan contributes $20M to NBA Players Legacy Fund to launch new initiative, 'The Jordan Assist'",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/michael-jordan-contributes-20m-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist",
-    "publishedAt": "2026-12-07",
-    "team": null,
-    "postedAt": 1796692459487
-  },
-  {
-    "headline": "Stephen Curry returns to play for Warriors after 9-game absence",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/stephen-curry-available-to-play-for-warriors-after-9-game-absence",
-    "publishedAt": "2026-12-07",
-    "team": "GSW",
-    "postedAt": 1796692459486
-  },
-  {
-    "headline": "Hawks' Lu Dort (shoulder) ruled out for at least a week",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/hawks-lu-dort-shoulder-injury-out-7-to-10-days",
-    "publishedAt": "2026-12-07",
-    "team": "ATL",
-    "postedAt": 1796692459485
   }
 ]
