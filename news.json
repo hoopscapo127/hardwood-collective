@@ -1,5 +1,21 @@
 [
   {
+    "headline": "Stephen Curry passes Hakeem Olajuwon, DeMar DeRozan on all-time scoring list",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/stephen-curry-passes-olajuwon-derozan-on-scoring-list",
+    "publishedAt": "2026-12-18",
+    "team": "GSW",
+    "postedAt": 1797685751493
+  },
+  {
+    "headline": "Thunder's Ajay Mitchell carried off court with apparent left leg injury",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/thunder-guard-ajay-mitchell-carried-off-court-with-apparent-left-leg-injury",
+    "publishedAt": "2026-12-18",
+    "team": "OKC",
+    "postedAt": 1797685751492
+  },
+  {
     "headline": "DeMar DeRozan moves to No. 15 on all-time scoring list",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/demar-derozan-no-15-all-time-scoring-list",
@@ -302,21 +318,5 @@
     "publishedAt": "2026-12-08",
     "team": "SAS",
     "postedAt": 1796822052116
-  },
-  {
-    "headline": "4 takeaways: Tatum-led Celtics drop Hawks to advance to NBA Cup Championship",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/4-takeaways-celtics-hawks-emirates-nba-cup-semifinals",
-    "publishedAt": "2026-12-08",
-    "team": "BOS",
-    "postedAt": 1796822052115
-  },
-  {
-    "headline": "Voting for 2027 NBA All-Star Game set to tip off on December 15",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/voting-for-2027-nba-all-star-game-set-to-tip-off-on-dec-15",
-    "publishedAt": "2026-12-08",
-    "team": null,
-    "postedAt": 1796735635000
   }
 ]
