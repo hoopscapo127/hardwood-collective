@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "source": "Basketball-Reference.com",
   "players": {
     "jamesle01": {
@@ -12,7 +12,7 @@
       "ws": 2.8
     },
     "jokicni01": {
-      "g": 25,
+      "g": 26,
       "ws": 3.3
     },
     "duranke01": {
@@ -53,7 +53,7 @@
     },
     "lillada01": {
       "g": 18,
-      "ws": 1.7
+      "ws": 1.8
     },
     "irvinky01": {
       "g": 20,
@@ -120,12 +120,12 @@
       "ws": 2.1
     },
     "murraja01": {
-      "g": 24,
-      "ws": 3.1
+      "g": 25,
+      "ws": 3.3
     },
     "holidjr01": {
-      "g": 22,
-      "ws": 1.7
+      "g": 23,
+      "ws": 1.8
     },
     "foxde01": {
       "g": 22,
@@ -152,8 +152,8 @@
       "ws": 0.3
     },
     "moranja01": {
-      "g": 12,
-      "ws": 0.6
+      "g": 13,
+      "ws": 0.8
     },
     "banchpa01": {
       "g": 2,

@@ -1,5 +1,29 @@
 [
   {
+    "headline": "Cooper Flagg scores 48 points in sensational final game as teenager",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/cooper-flagg-scores-48-teenager-epic-start",
+    "publishedAt": "2026-12-20",
+    "team": "DAL",
+    "postedAt": 1797772131002
+  },
+  {
+    "headline": "Thunder's Ajay Mitchell suffers season-ending ACL, MCL tears",
+    "source": "AP",
+    "url": "https://www.nba.com/news/ajay-mitchell-suffers-season-ending-acl-mcl-injury",
+    "publishedAt": "2026-12-19",
+    "team": "OKC",
+    "postedAt": 1797772131001
+  },
+  {
+    "headline": "Tyrese Haliburton out at least 3 weeks after aggravating hamstring injury",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/tyrese-haliburton-out-3-weeks-hamstring-injury",
+    "publishedAt": "2026-12-20",
+    "team": "IND",
+    "postedAt": 1797772131000
+  },
+  {
     "headline": "Stephen Curry passes Hakeem Olajuwon, DeMar DeRozan on all-time scoring list",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/stephen-curry-passes-olajuwon-derozan-on-scoring-list",
@@ -294,29 +318,5 @@
     "publishedAt": "2026-12-09",
     "team": "TOR",
     "postedAt": 1796908427000
-  },
-  {
-    "headline": "Spurs guard Dylan Harper exits NBA Cup Semifinals with ankle injury",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/spurs-dylan-harper-exits-nba-cup-ankle-injury",
-    "publishedAt": "2026-12-08",
-    "team": "SAS",
-    "postedAt": 1796865223000
-  },
-  {
-    "headline": "Scottie Barnes ties Raptors record with career-high 54 points in win",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/scottie-barnes-ties-raptors-record-with-career-high-54-points",
-    "publishedAt": "2026-12-07",
-    "team": "TOR",
-    "postedAt": 1796822052117
-  },
-  {
-    "headline": "4 takeaways: Wembanyama dazzles as Spurs punch ticket to NBA Cup title game",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/4-takeaways-spurs-grizzlies-emirates-nba-cup-semifinals",
-    "publishedAt": "2026-12-08",
-    "team": "SAS",
-    "postedAt": 1796822052116
   }
 ]
