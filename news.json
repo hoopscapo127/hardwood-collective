@@ -1,5 +1,21 @@
 [
   {
+    "headline": "Klay Thompson hits career 3-pointer No. 3,000 in win vs. Bulls",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/klay-thompson-3000-career-3-pointers",
+    "publishedAt": "2026-12-22",
+    "team": "MIA",
+    "postedAt": 1797944933001
+  },
+  {
+    "headline": "Goga Bitadze to miss remainder of the 2026-27 season",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/goga-bitadze-orlando-magic-to-miss-remainder-of-season",
+    "publishedAt": "2026-12-20",
+    "team": "ORL",
+    "postedAt": 1797944933000
+  },
+  {
     "headline": "NBA announces penalties and findings arising from investigation of Milwaukee Bucks and Gary Trent Jr.",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/nba-announces-penalties-milwaukee-bucks",
@@ -302,21 +318,5 @@
     "publishedAt": "2026-12-10",
     "team": null,
     "postedAt": 1796951626001
-  },
-  {
-    "headline": "Malik Beasley pleads guilty on federal gambling charge for rigging games to win prop bets",
-    "source": "CBS Sports",
-    "url": "https://www.cbssports.com/nba/news/malik-beasley-pleads-guilty-federal-gambling-charges/",
-    "publishedAt": "2026-12-09",
-    "team": null,
-    "postedAt": 1796951626000
-  },
-  {
-    "headline": "Jalen Brunson named TIME's 2026 Athlete of the Year",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/jalen-brunson-named-time-2026-athlete-of-the-year",
-    "publishedAt": "2026-12-09",
-    "team": "NYK",
-    "postedAt": 1796908427001
   }
 ]
