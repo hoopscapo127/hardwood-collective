@@ -1,5 +1,13 @@
 [
   {
+    "headline": "NBA announces penalties and findings arising from investigation of Milwaukee Bucks and Gary Trent Jr.",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/nba-announces-penalties-milwaukee-bucks",
+    "publishedAt": "2026-12-19",
+    "team": "MIL",
+    "postedAt": 1797901730000
+  },
+  {
     "headline": "Cooper Flagg scores 48 points in sensational final game as teenager",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/cooper-flagg-scores-48-teenager-epic-start",
@@ -310,13 +318,5 @@
     "publishedAt": "2026-12-09",
     "team": "NYK",
     "postedAt": 1796908427001
-  },
-  {
-    "headline": "Leonard says not playing is 'frustrating' in first comments since injury",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/leonard-says-not-playing-is-frustrating-in-first-comments-since-injury",
-    "publishedAt": "2026-12-09",
-    "team": "TOR",
-    "postedAt": 1796908427000
   }
 ]
