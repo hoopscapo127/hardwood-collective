@@ -1,5 +1,21 @@
 [
   {
+    "headline": "Knicks' Jalen Brunson misses game vs. Cavs with sore left wrist",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/jalen-brunson-wrist-misses-game-vs-cavaliers",
+    "publishedAt": "2026-12-22",
+    "team": "NYK",
+    "postedAt": 1797988730001
+  },
+  {
+    "headline": "Celtics become first organization to sweep NBA, G League in-season tournaments",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/celtics-become-first-organization-to-sweep-nba-g-league-in-season-tournaments",
+    "publishedAt": "2026-12-22",
+    "team": "BOS",
+    "postedAt": 1797988730000
+  },
+  {
     "headline": "Klay Thompson hits career 3-pointer No. 3,000 in win vs. Bulls",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/klay-thompson-3000-career-3-pointers",
@@ -302,21 +318,5 @@
     "publishedAt": "2026-12-11",
     "team": "BKN",
     "postedAt": 1796994831000
-  },
-  {
-    "headline": "Spurs' Keldon Johnson out several weeks with hamstring injury",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/spurs-keldon-johnson-hamstring-strain-out-several-weeks",
-    "publishedAt": "2026-12-10",
-    "team": "SAS",
-    "postedAt": 1796994830999
-  },
-  {
-    "headline": "Walmart heiress' $13 billion bid for Las Vegas NBA expansion team recommended for approval, per report",
-    "source": "CBS Sports",
-    "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-recommendation/",
-    "publishedAt": "2026-12-10",
-    "team": null,
-    "postedAt": 1796951626001
   }
 ]
