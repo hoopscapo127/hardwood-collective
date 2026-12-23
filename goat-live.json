@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "source": "Basketball-Reference.com",
   "players": {
     "jamesle01": {
@@ -28,8 +28,8 @@
       "ws": 0.1
     },
     "gilgesh01": {
-      "g": 27,
-      "ws": 3.5
+      "g": 28,
+      "ws": 3.6
     },
     "hardeja01": {
       "g": 28,
@@ -40,8 +40,8 @@
       "ws": 3.9
     },
     "davisan02": {
-      "g": 25,
-      "ws": 3.1
+      "g": 26,
+      "ws": 3.3
     },
     "embiijo01": {
       "g": 21,
@@ -132,8 +132,8 @@
       "ws": 1.7
     },
     "youngtr01": {
-      "g": 29,
-      "ws": 2.2
+      "g": 30,
+      "ws": 2.3
     },
     "siakapa01": {
       "g": 28,

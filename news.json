@@ -1,5 +1,13 @@
 [
   {
+    "headline": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/nba-awards-expansion-franchise-to-las-vegas-which-will-join-for-2029-30-season",
+    "publishedAt": "2026-12-22",
+    "team": null,
+    "postedAt": 1798031335000
+  },
+  {
     "headline": "Knicks' Jalen Brunson misses game vs. Cavs with sore left wrist",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/jalen-brunson-wrist-misses-game-vs-cavaliers",
@@ -310,13 +318,5 @@
     "publishedAt": "2026-12-11",
     "team": "GSW",
     "postedAt": 1797038024000
-  },
-  {
-    "headline": "Reports: Nets deal Michael Porter Jr. to Pelicans in 4-player swap",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/nets-pelicans-michael-porter-jr-trey-murphy-trade",
-    "publishedAt": "2026-12-11",
-    "team": "BKN",
-    "postedAt": 1796994831000
   }
 ]
