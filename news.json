@@ -1,5 +1,13 @@
 [
   {
+    "headline": "Milwaukee Bucks relieve Jon Horst of his role as GM",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/milwaukee-bucks-relieve-jon-horst-of-his-role-as-gm",
+    "publishedAt": "2026-12-22",
+    "team": "MIL",
+    "postedAt": 1798074528000
+  },
+  {
     "headline": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/nba-awards-expansion-franchise-to-las-vegas-which-will-join-for-2029-30-season",
@@ -310,13 +318,5 @@
     "publishedAt": "2026-12-11",
     "team": "DET",
     "postedAt": 1797081227000
-  },
-  {
-    "headline": "Warriors' Jimmy Butler, Moses Moody progressing in recoveries from knee surgeries",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/warriors-jimmy-butler-moses-moody-progressing-surgeries",
-    "publishedAt": "2026-12-11",
-    "team": "GSW",
-    "postedAt": 1797038024000
   }
 ]
