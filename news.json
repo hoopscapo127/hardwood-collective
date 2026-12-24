@@ -1,5 +1,13 @@
 [
   {
+    "headline": "Starting 5: Young stars shine, 30 teams in action tonight",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/starting-5-december-23-2026",
+    "publishedAt": "2026-12-23",
+    "team": null,
+    "postedAt": 1798117727000
+  },
+  {
     "headline": "Milwaukee Bucks relieve Jon Horst of his role as GM",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/milwaukee-bucks-relieve-jon-horst-of-his-role-as-gm",
@@ -310,13 +318,5 @@
     "publishedAt": "2026-12-11",
     "team": "SAS",
     "postedAt": 1797081227001
-  },
-  {
-    "headline": "Pistons share updates on Cade Cunningham, Jalen Duren",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/pistons-share-updates-on-cunningham-and-duren",
-    "publishedAt": "2026-12-11",
-    "team": "DET",
-    "postedAt": 1797081227000
   }
 ]
