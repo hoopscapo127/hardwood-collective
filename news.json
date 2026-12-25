@@ -1,5 +1,29 @@
 [
   {
+    "headline": "Reports: Knicks, Karl-Anthony Towns agree to 4-year deal",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/knicks-extend-karl-anthony-towns",
+    "publishedAt": "2026-12-24",
+    "team": "NYK",
+    "postedAt": 1798204129000
+  },
+  {
+    "headline": "Luka Dončić out for Christmas Day game against Sixers",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/luka-doncic-out-for-christmas-day-game-against-sixers",
+    "publishedAt": "2026-12-24",
+    "team": "LAL",
+    "postedAt": 1798204128999
+  },
+  {
+    "headline": "James Harden moves to No. 10 on all-time assists list",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/james-harden-no-10-all-time-assists",
+    "publishedAt": "2026-12-24",
+    "team": "CLE",
+    "postedAt": 1798204128998
+  },
+  {
     "headline": "Starting 5: Boston's 10 straight headlines action-packed 15-game night",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/starting-5-december-24-2026",
@@ -294,29 +318,5 @@
     "publishedAt": "2026-12-12",
     "team": "DAL",
     "postedAt": 1797124426002
-  },
-  {
-    "headline": "Celtics' Jayson Tatum named Emirates NBA Cup MVP",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/jayson-tatum-2026-emirates-nba-cup-mvp",
-    "publishedAt": "2026-12-12",
-    "team": "BOS",
-    "postedAt": 1797124426001
-  },
-  {
-    "headline": "Commissioner Silver touches on expansion, NBA Europe, future of NBA Cup",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/commissioner-silver-expansion-cup-nba-europe",
-    "publishedAt": "2026-12-12",
-    "team": null,
-    "postedAt": 1797124426000
-  },
-  {
-    "headline": "Emirates NBA Cup Championship recap: Celtics top Spurs to take title",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/emirates-nba-cup-championship-spurs-celtics-live-updates",
-    "publishedAt": "2026-12-11",
-    "team": "BOS",
-    "postedAt": 1797081227002
   }
 ]
