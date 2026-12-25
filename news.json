@@ -1,5 +1,13 @@
 [
   {
+    "headline": "Starting 5: Boston's 10 straight headlines action-packed 15-game night",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/starting-5-december-24-2026",
+    "publishedAt": "2026-12-24",
+    "team": null,
+    "postedAt": 1798160938000
+  },
+  {
     "headline": "Starting 5: Young stars shine, 30 teams in action tonight",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/starting-5-december-23-2026",
@@ -310,13 +318,5 @@
     "publishedAt": "2026-12-11",
     "team": "BOS",
     "postedAt": 1797081227002
-  },
-  {
-    "headline": "Spurs guard De'Aaron Fox exits Emirates NBA Cup Championship with hamstring injury",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/deaaron-fox-exits-nba-cup-championship-game",
-    "publishedAt": "2026-12-11",
-    "team": "SAS",
-    "postedAt": 1797081227001
   }
 ]
