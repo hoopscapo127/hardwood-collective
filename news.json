@@ -1,5 +1,13 @@
 [
   {
+    "headline": "Father-Son History: LeBron James guarded by son Bronny James in Christmas Day duel",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/lebron-bronny-father-son-history",
+    "publishedAt": "2026-12-26",
+    "team": null,
+    "postedAt": 1798290529000
+  },
+  {
     "headline": "Victor Wembanyama delivers on Christmas Day to push Spurs past Knicks",
     "source": "AP",
     "url": "https://www.nba.com/news/victor-wembanyama-uses-another-huge-game-on-christmas-day-to-make-sure-the-spurs-finish-the-knicks-this-time",
@@ -310,13 +318,5 @@
     "publishedAt": "2026-12-13",
     "team": "ATL",
     "postedAt": 1797167630001
-  },
-  {
-    "headline": "Magic's Franz Wagner leaves game vs. 76ers with sprained left ankle",
-    "source": "AP",
-    "url": "https://www.nba.com/news/magic-franz-wagner-sprained-left-ankle",
-    "publishedAt": "2026-12-13",
-    "team": "ORL",
-    "postedAt": 1797167630000
   }
 ]
