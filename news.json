@@ -1,5 +1,13 @@
 [
   {
+    "headline": "Victor Wembanyama delivers on Christmas Day to push Spurs past Knicks",
+    "source": "AP",
+    "url": "https://www.nba.com/news/victor-wembanyama-uses-another-huge-game-on-christmas-day-to-make-sure-the-spurs-finish-the-knicks-this-time",
+    "publishedAt": "2026-12-25",
+    "team": "SAS",
+    "postedAt": 1798247329000
+  },
+  {
     "headline": "Reports: Knicks, Karl-Anthony Towns agree to 4-year deal",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/knicks-extend-karl-anthony-towns",
@@ -310,13 +318,5 @@
     "publishedAt": "2026-12-13",
     "team": "ORL",
     "postedAt": 1797167630000
-  },
-  {
-    "headline": "Kyrie Irving to play through thumb fracture with splint",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/kyrie-irving-thumb-injury-dec-2026",
-    "publishedAt": "2026-12-12",
-    "team": "DAL",
-    "postedAt": 1797124426002
   }
 ]
