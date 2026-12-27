@@ -1,5 +1,21 @@
 [
   {
+    "headline": "Donte DiVincenzo rejoins Wolves for Christmas, 8 months after Achilles injury",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/timberwolves-donte-divincenzo-return-christmas-day",
+    "publishedAt": "2026-12-26",
+    "team": "MIN",
+    "postedAt": 1798333728001
+  },
+  {
+    "headline": "Trail Blazers sign veteran guard Gary Trent Jr.",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/trail-blazers-sign-veteran-guard-gary-trent-jr",
+    "publishedAt": "2026-12-26",
+    "team": "POR",
+    "postedAt": 1798333728000
+  },
+  {
     "headline": "Father-Son History: LeBron James guarded by son Bronny James in Christmas Day duel",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/lebron-bronny-father-son-history",
@@ -302,21 +318,5 @@
     "publishedAt": "2026-12-12",
     "team": null,
     "postedAt": 1797297230001
-  },
-  {
-    "headline": "LeBron James makes 1st hole-in-one at Isleworth Golf and Country Club",
-    "source": "AP",
-    "url": "https://www.nba.com/news/lebron-james-makes-1st-hole-in-one-at-isleworth-golf-and-country-club",
-    "publishedAt": "2026-12-13",
-    "team": "LAL",
-    "postedAt": 1797297230000
-  },
-  {
-    "headline": "Hawks guard Jalen Johnson exits early vs. Trail Blazers after ankle injury",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/hawks-jalen-johnson-exits-injury",
-    "publishedAt": "2026-12-13",
-    "team": "ATL",
-    "postedAt": 1797167630001
   }
 ]
