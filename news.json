@@ -1,5 +1,13 @@
 [
   {
+    "headline": "Warriors' Stephen Curry to get MRI on right knee, will miss game vs. Suns",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/warriors-stephen-curry-to-get-mri-on-right-knee-will-miss-game-vs-suns",
+    "publishedAt": "2026-12-28",
+    "team": "GSW",
+    "postedAt": 1798463330000
+  },
+  {
     "headline": "Cooper Flagg adds another line to his legacy in win over Suns",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/cooper-flagg-40-points-15-assists",
@@ -310,13 +318,5 @@
     "publishedAt": "2026-12-14",
     "team": "WAS",
     "postedAt": 1797383633001
-  },
-  {
-    "headline": "Starting 5: Randle's Tissot buzzer-beater, Celtics rise to 1st, Coast 2 Coast Tuesday",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/starting-5-december-15-2026",
-    "publishedAt": "2026-12-15",
-    "team": null,
-    "postedAt": 1797383633000
   }
 ]
