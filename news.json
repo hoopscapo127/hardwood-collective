@@ -1,5 +1,21 @@
 [
   {
+    "headline": "Cooper Flagg adds another line to his legacy in win over Suns",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/cooper-flagg-40-points-15-assists",
+    "publishedAt": "2026-12-26",
+    "team": "DAL",
+    "postedAt": 1798420125001
+  },
+  {
+    "headline": "Wembanyama ruled out of Spurs' matchup with Hawks after spraining ankle in game vs. Knicks",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/victor-wembanyama-wont-play-against-hawks",
+    "publishedAt": "2026-12-27",
+    "team": "SAS",
+    "postedAt": 1798420125000
+  },
+  {
     "headline": "Donte DiVincenzo rejoins Wolves for Christmas, 8 months after Achilles injury",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/timberwolves-donte-divincenzo-return-christmas-day",
@@ -302,21 +318,5 @@
     "publishedAt": "2026-12-15",
     "team": null,
     "postedAt": 1797383633000
-  },
-  {
-    "headline": "Starting 5: Wemby drops 46 in epic rally, Celtics extend streak & what's trending",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/starting-5-december-14-2026",
-    "publishedAt": "2026-12-14",
-    "team": null,
-    "postedAt": 1797340428000
-  },
-  {
-    "headline": "Emirates NBA Cup: Jayson Tatum, Victor Wembanyama headline All-Tournament Team",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/all-tournament-team-emirates-nba-cup-2026",
-    "publishedAt": "2026-12-12",
-    "team": null,
-    "postedAt": 1797297230001
   }
 ]
