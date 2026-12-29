@@ -1,5 +1,13 @@
 [
   {
+    "headline": "Austin Reaves rises from his sickbed and scores 40 points in a skid-snapping win for his Lakers",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/austin-reaves-rises-from-his-sickbed-and-scores-40-points-in-a-skid-snapping-win-for-his-lakers",
+    "publishedAt": "2026-12-28",
+    "team": "LAL",
+    "postedAt": 1798549732000
+  },
+  {
     "headline": "Nuggets waive veteran swingman DeMar DeRozan, ending short stint with Nikola Jokic and the team",
     "source": "AP",
     "url": "https://www.nba.com/news/nuggets-waive-veteran-swingman-demar-derozan-ending-short-stint-with-nikola-jokic-and-the-team",
@@ -310,13 +318,5 @@
     "publishedAt": "2026-12-15",
     "team": "NYK",
     "postedAt": 1797426530001
-  },
-  {
-    "headline": "Hawks' CJ McCollum (calf strain) to resume basketball activities",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/cj-mccollum-to-resume-basketball-activities",
-    "publishedAt": "2026-12-15",
-    "team": "ATL",
-    "postedAt": 1797426530000
   }
 ]
