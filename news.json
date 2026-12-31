@@ -1,5 +1,13 @@
 [
   {
+    "headline": "Starting 5: Cooper Flagg is on fire, LeBron shines on birthday eve",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/starting-5-december-30-2026",
+    "publishedAt": "2026-12-30",
+    "team": null,
+    "postedAt": 1798722538000
+  },
+  {
     "headline": "Streaking Celtics, led by Jayson Tatum, have found fast cohesion following offseason moves",
     "source": "AP",
     "url": "https://www.nba.com/news/streaking-celtics-led-by-jayson-tatum-have-found-fast-cohesion",
@@ -310,13 +318,5 @@
     "publishedAt": "2026-12-17",
     "team": "LAL",
     "postedAt": 1797512935001
-  },
-  {
-    "headline": "Rockets' Ime Udoka fined $50,000 for inappropriate language towards official",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/rockets-ime-udoka-fined-inappropriate-language-official",
-    "publishedAt": "2026-12-16",
-    "team": "HOU",
-    "postedAt": 1797512935000
   }
 ]
