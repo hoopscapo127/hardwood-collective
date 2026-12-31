@@ -1,5 +1,13 @@
 [
   {
+    "headline": "Streaking Celtics, led by Jayson Tatum, have found fast cohesion following offseason moves",
+    "source": "AP",
+    "url": "https://www.nba.com/news/streaking-celtics-led-by-jayson-tatum-have-found-fast-cohesion",
+    "publishedAt": "2026-12-29",
+    "team": "BOS",
+    "postedAt": 1798679329000
+  },
+  {
     "headline": "Reports: Wizards trade Anthony Davis to Warriors",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/reports-wizards-trade-anthony-davis-to-warriors",
@@ -310,13 +318,5 @@
     "publishedAt": "2026-12-16",
     "team": "HOU",
     "postedAt": 1797512935000
-  },
-  {
-    "headline": "Stephen Curry out vs. Pacers with right elbow soreness",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/stephen-curry-out-vs-pacers-with-right-elbow-soreness",
-    "publishedAt": "2026-12-16",
-    "team": "GSW",
-    "postedAt": 1797469730001
   }
 ]
