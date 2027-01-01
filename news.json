@@ -1,5 +1,21 @@
 [
   {
+    "headline": "Cooper Flagg (right arm bruise) doubtful vs. Rockets",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/cooper-flagg-right-arm-bruise-doubtful-vs-rockets",
+    "publishedAt": "2026-12-31",
+    "team": "DAL",
+    "postedAt": 1798765727001
+  },
+  {
+    "headline": "Spurs vs. Knicks delivered most-watched noon NBA Christmas Day game ever",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/spurs-vs-knicks-delivered-most-watched-noon-nba-christmas-day-game-ever",
+    "publishedAt": "2026-12-30",
+    "team": null,
+    "postedAt": 1798765727000
+  },
+  {
     "headline": "Starting 5: Cooper Flagg is on fire, LeBron shines on birthday eve",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/starting-5-december-30-2026",
@@ -302,21 +318,5 @@
     "publishedAt": "2026-12-17",
     "team": null,
     "postedAt": 1797556135000
-  },
-  {
-    "headline": "Nuggets trade Aaron Gordon and picks to Clippers for three players",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/nuggets-clippers-aaron-gordon-trade",
-    "publishedAt": "2026-12-17",
-    "team": "DEN",
-    "postedAt": 1797512935002
-  },
-  {
-    "headline": "Luka Dončić explodes for team-record 31 points in 1st quarter vs. Wolves",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/luka-doncic-lakers-record-1st-quarter",
-    "publishedAt": "2026-12-17",
-    "team": "LAL",
-    "postedAt": 1797512935001
   }
 ]
