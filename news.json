@@ -1,5 +1,13 @@
 [
   {
+    "headline": "Warriors guard Brandin Podziemski (torn oblique) to be re-evaluated in two weeks",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/warriors-guard-brandin-podziemski-torn-oblique-to-be-re-evaluated-in-two-weeks",
+    "publishedAt": "2027-01-01",
+    "team": "GSW",
+    "postedAt": 1798852130000
+  },
+  {
     "headline": "Cooper Flagg (right arm bruise) doubtful vs. Rockets",
     "source": "NBA.com",
     "url": "https://www.nba.com/news/cooper-flagg-right-arm-bruise-doubtful-vs-rockets",
@@ -310,13 +318,5 @@
     "publishedAt": "2026-12-17",
     "team": "TOR",
     "postedAt": 1797556135001
-  },
-  {
-    "headline": "Nuggets center Nikola Jokić and Trail Blazers guard Ja Morant fined",
-    "source": "NBA.com",
-    "url": "https://www.nba.com/news/nuggets-center-nikola-jokic-and-trail-blazers-guard-ja-morant-fined",
-    "publishedAt": "2026-12-17",
-    "team": null,
-    "postedAt": 1797556135000
   }
 ]
